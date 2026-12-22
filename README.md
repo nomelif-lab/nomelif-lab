@@ -1,15 +1,11 @@
 # Nomelif
 
-I work with myth, material and light. I am at the beginning of my practice.
+I came to art through a question I have never managed to put down, which is what remains of a person once they are no longer there to explain themselves. I don't think it is a gloomy question. Most of what I love was made by people whose names I will never know, and yet when I stand in front of a wall they raised or a face they painted, I feel that somebody is still speaking, patiently, and that it is my turn to listen. I would like to make things that can do this for someone else one day.
 
-I look for the moment in an old story that still speaks to me, and for the material that can hold it. Next to that, I build small digital tools, with AI as a working partner.
+This is why I keep returning to the old myths. I don't read them as stories about gods, because the longer I stay with them the more they seem to be about an hour that everybody knows, when something is taken from you and you have to go down after it without any promise that you will come back. In almost all of them the one who returns does not bring what they went looking for. They bring something smaller and stranger, and it turns out to be the thing that other people needed. I find a great deal of comfort in that, and I suspect that making a work is a modest version of the same journey.
 
-## Projects
+I am drawn to materials that are slower than I am, such as wax, metal, wood, earth and pigment. They were here long before me and they have their own opinion about what can be done with them, so working with them begins with paying attention. We live among images that appear in a second and are gone in the next, and I use them like everyone else, but they rarely ask anything of me. A thing made by hand carries the hours that went into it, along with the doubts and the corrections, and I believe that we feel those hours even when nobody tells us about them.
 
-**ĪMURU**: a house for art built around old myths. In preparation.
+I also believe that a work is not finished when the artist puts down the tools. It is finished later, and many times over, whenever someone stops in front of it and brings their own life to it. For that reason I care less about being understood than about leaving enough room for another person to enter. If there is an idea behind everything I hope to do, it is probably this one: what we find in the dark is not really ours to keep, and it only becomes worth the trouble when we give it away.
 
-**REPER**: an experiment in describing homes with open, checkable criteria. In development.
-
-## How I work
-
-Slowly, with sources I can check. What is not finished, I call unfinished.
+I am at the beginning, and I would rather say so than pretend otherwise. There are no finished works to show here yet, only drawings, notes, and a house for art that I am slowly building under the name ĪMURU. I am learning to be patient with this stage, because I have come to think that the time before a work exists belongs to the work as well. When there is something that can stand on its own, I will put it here and say very little about it.
